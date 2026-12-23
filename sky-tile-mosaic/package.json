@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-sky-tile-mosaic",
+  "version": "0.1.0",
+  "description": "Toggle decorative night-sky print tiles in a grid and count selected colors.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "sky-tile-mosaic.css",
+    "sky-tile-mosaic.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "sky-tile-mosaic"
+  }
+}
