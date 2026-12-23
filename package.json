@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/love-unseen-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional navy and pearl twilight journal components inspired by Love Unseen Beneath the Clear Night Sky, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "memory-constellation",
+    "invitation-rsvp",
+    "meeting-slip",
+    "conversation-deck",
+    "postcard-composer",
+    "envelope-index",
+    "texture-caption",
+    "moon-ornament",
+    "constellation-drawing",
+    "twilight-gradient",
+    "lamp-proof",
+    "star-garland",
+    "postcard-puzzle",
+    "club-badges",
+    "study-blocks",
+    "cafe-seating",
+    "exhibit-layout",
+    "library-shelf",
+    "notebook-layout",
+    "embossed-card",
+    "envelope-fold",
+    "ribbon-palette",
+    "sky-tile-mosaic",
+    "border-proof",
+    "picnic-checklist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "twilight-journal",
+    "correspondence",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
