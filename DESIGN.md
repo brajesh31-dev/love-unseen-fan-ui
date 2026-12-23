@@ -1,0 +1,3 @@
+# Twilight correspondence journal
+
+Pearl paper, rose pink and navy ink frame a letterpress journal of shared campus memories. The Memory Constellation uses illustrated cards, chronological dated notes, a motif filter, retained keyboard focus and undo. Every chapter includes original illustrated art and its own working local model. Blindness is represented respectfully, characters act independently, and image descriptions and text states accompany visual motifs. Native keyboard controls, reduced-motion styles, visible focus, and 930/390/320 px layouts support varied ways to interact. These are fictional scenes and local samples, not a claim of complete accessibility conformance.
