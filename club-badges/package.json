@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-club-badges",
+  "version": "0.1.0",
+  "description": "Assign a campus club badge to each fictional attendee and count badges by category.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-badges.css",
+    "club-badges.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "club-badges"
+  }
+}
