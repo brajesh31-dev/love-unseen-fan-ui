@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-envelope-index",
+  "version": "0.1.0",
+  "description": "File sample memories into envelope categories then filter or delete individual slips.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "envelope-index.css",
+    "envelope-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "envelope-index"
+  }
+}
