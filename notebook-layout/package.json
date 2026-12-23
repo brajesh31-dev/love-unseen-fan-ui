@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-notebook-layout",
+  "version": "0.1.0",
+  "description": "Adjust journal column width and sample type line spacing with live page preview.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "notebook-layout.css",
+    "notebook-layout.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "notebook-layout"
+  }
+}
