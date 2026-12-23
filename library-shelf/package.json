@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-library-shelf",
+  "version": "0.1.0",
+  "description": "Filter fictional campus library books by category and toggle their local reading status.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "library-shelf.css",
+    "library-shelf.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "library-shelf"
+  }
+}
