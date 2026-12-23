@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-conversation-deck",
+  "version": "0.1.0",
+  "description": "Deal a gentle fictional conversation prompt, skip it or mark it complete; replay the deck.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "conversation-deck.css",
+    "conversation-deck.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "conversation-deck"
+  }
+}
