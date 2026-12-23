@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-picnic-checklist",
+  "version": "0.1.0",
+  "description": "Manage sample picnic stationery and hospitality items with editable checklist and progress.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "picnic-checklist.css",
+    "picnic-checklist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "picnic-checklist"
+  }
+}
