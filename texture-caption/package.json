@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-texture-caption",
+  "version": "0.1.0",
+  "description": "Arrange accessible text descriptions for a fictional textured scrapbook; choose a tactile motif and preview both text and pattern.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "texture-caption.css",
+    "texture-caption.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "texture-caption"
+  }
+}
