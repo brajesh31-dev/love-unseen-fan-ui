@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-envelope-fold",
+  "version": "0.1.0",
+  "description": "Preview a decorative folded-paper avatar, varying flap height and paper proportions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "envelope-fold.css",
+    "envelope-fold.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "envelope-fold"
+  }
+}
