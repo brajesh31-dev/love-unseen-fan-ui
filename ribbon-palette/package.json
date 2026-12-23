@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-ribbon-palette",
+  "version": "0.1.0",
+  "description": "Choose and reorder decorative ribbon swatches with an undoable list.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ribbon-palette.css",
+    "ribbon-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "ribbon-palette"
+  }
+}
