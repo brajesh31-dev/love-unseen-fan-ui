@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-twilight-gradient",
+  "version": "0.1.0",
+  "description": "Mix paper-print gradient endpoint colors and angle; preview live and copy the CSS value as text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "twilight-gradient.css",
+    "twilight-gradient.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "twilight-gradient"
+  }
+}
