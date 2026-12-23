@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/loveunseen-invitation-rsvp",
+  "version": "0.1.0",
+  "description": "Record invited friends and their local fictional RSVP, with attendance count.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "invitation-rsvp.css",
+    "invitation-rsvp.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/love-unseen-fan-ui.git",
+    "directory": "invitation-rsvp"
+  }
+}
