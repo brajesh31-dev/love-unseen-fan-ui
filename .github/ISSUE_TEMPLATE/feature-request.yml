@@ -1,0 +1,75 @@
+name: Component or documentation improvement
+description: Propose a meaningful interaction, reusable API, accessibility, or documentation improvement.
+title: "[Improvement]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose one concrete task that the twilight journal should support more effectively. Check existing issues and the [chapter directory](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/README.md) first. Please avoid copied franchise art, feature duplicates, and proposals that only increase file or component counts. For security concerns use the [security policy](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SECURITY.md), not this public form.
+  - type: dropdown
+    id: improvement-type
+    attributes:
+      label: Improvement type
+      options:
+        - Existing chapter interaction
+        - Gallery navigation or preview
+        - Reusable component interface or integration
+        - Accessibility or reduced motion
+        - Documentation, examples, or verification
+    validations:
+      required: true
+  - type: input
+    id: affected-chapter
+    attributes:
+      label: Affected chapter, path, or gallery
+      placeholder: study-blocks or gallery.js
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem or limitation
+      description: Explain the real task that is currently difficult or impossible using fictional examples.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-behavior
+    attributes:
+      label: Proposed behavior
+      description: Describe inputs, state transitions, visible result, resets, or independent instances as relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility and responsive requirements
+      description: Explain keyboard/focus, semantic labels, motion preferences, viewport, or why a particular requirement is not applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Testable acceptance criteria
+      description: Suggest concrete positive, boundary, and regression examples. Do not claim checks have already passed unless verified.
+      placeholder: |
+        - Given ...
+        - When ...
+        - Then ...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and additional context
+      description: Existing chapter overlap, tradeoffs, relevant source links, or original design reference; no restricted assets or private information.
+  - type: checkboxes
+    id: proposal-checklist
+    attributes:
+      label: Proposal checklist
+      options:
+        - label: I checked the existing directory and issues for overlap.
+          required: true
+        - label: The proposal concerns original code or documentation and does not require unauthorized redistribution of artwork or other assets.
+          required: true
