@@ -1,0 +1,83 @@
+name: Bug or accessibility report
+description: Report a reproducible gallery, standalone chapter, documentation, or accessibility problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an ordinary reproducible problem. Search existing issues first, and use only fictional example data. For suspected vulnerabilities or confidential exposure, follow the [security policy](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SECURITY.md) instead of this public form. See the [support guide](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SUPPORT.md) for troubleshooting.
+  - type: dropdown
+    id: affected-area
+    attributes:
+      label: Affected area
+      description: Choose the closest area; add the exact chapter below.
+      options:
+        - Gallery search, category filter, or preview
+        - Standalone chapter interaction
+        - Accessibility, keyboard, focus, contrast, or motion
+        - Local archive, readme, or verification tooling
+        - Other repository documentation
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: Exact chapter slug, page URL, or file
+      description: Provide a public route or repository-relative path. Use no private URLs.
+      placeholder: memory-constellation/index.html
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the starting state and real pointer or keyboard actions using fictional values.
+      placeholder: |
+        1. Open the standalone example.
+        2. Use the relevant control.
+        3. Observe the result or focus.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe the value, visible state, keyboard focus, or document behavior that should occur.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the observed value, error, or inaccessible state; do not include confidential data.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and version
+      description: Browser and version, OS, viewport/zoom, keyboard or pointer, reduced-motion setting if relevant; public versus local, and source commit if known.
+      placeholder: |
+        Browser:
+        Operating system:
+        Approximate viewport and zoom:
+        Input method / reduced motion:
+        Site route or commit:
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional evidence
+      description: A sanitized log, relevant public link, or screenshot of fictional values only. Mention checks actually run and any limitations.
+  - type: checkboxes
+    id: reporting-checklist
+    attributes:
+      label: Reporting checklist
+      options:
+        - label: I checked the existing issue list for a matching problem.
+          required: true
+        - label: I used fictional example values and removed private information, credentials, and exploit details.
+          required: true
