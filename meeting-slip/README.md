@@ -32,7 +32,7 @@ On the initial document the first window is 17:00–18:30 and the second 18:00�
 | `#c` | time input | 18:00, second start |
 | `#d` | time input | 19:00, second end |
 | `#overlap` | result paragraph | 30 min overlap at initial values |
-| `#bars` | paper-row container | Two individual duration rows |
+| `#bars` | paper-row container | Two individual duration rows: finite duration or unavailable |
 | `#summary` | strip span | Present, not updated in this script |
 | `#status` | status paragraph | Present, but not used for overlap announcements |
 
@@ -60,7 +60,7 @@ Each input's `oninput` points to the same draw function. The main overlap text i
 
 Try the default, then move the second start forward to 19:00 while leaving its original end at 19:00. It is a zero-duration second window and does not overlap the first. Set the second end later to make a non-overlapping positive-duration window. Move the second start to 18:30 while leaving the end later, then observe the boundary-touch case. For a fully contained interval, set the first end to 19:00 and the second window to 17:30–18:00; the overlap matches all 30 minutes of the smaller window.
 
-For an inverted window, move a start after its corresponding end. The main result changes to Check windows; the corresponding duration row is clamped to 0 min. Clearing a time input is a different invalid state: the main result is Check windows, and the affected duration row can currently show NaN min. This is an actual UI limitation, not an intended valid duration. A future improvement should replace that row value with an explicit unavailable state and check all four fields. This README does not change the implementation.
+For an inverted window, move a start after its corresponding end. The main result changes to Check windows; the corresponding finite duration row is clamped to 0 min. Clearing a time input is a different invalid state: the main result is Check windows, and the affected duration row reads Window 1 · unavailable or Window 2 · unavailable, depending on the field cleared. A row is unavailable whenever either of its endpoints is nonfinite. The other row continues displaying its own duration if both of its endpoints are finite. If both windows have a missing endpoint, both rows are unavailable. Restore the missing values to recalculate the overlap and both durations immediately. This explicit unavailable state replaces the previous NaN min display; it is not a zero-minute duration.
 
 ## Keyboard and presentation
 
@@ -71,9 +71,9 @@ The large overlap paragraph is not explicitly an `aria-live` output, and the sta
 ## Limits and review checklist
 
 - Test valid overlapping intervals, disjoint intervals, equal boundaries, a contained window, inverted ranges and cleared input.
-- Review the individual window durations as well as the main overlap. The current empty-value row limitation must not be reported as a successful valid duration.
+- Review the individual window durations as well as the main overlap. Missing endpoints must display unavailable only on their affected rows, and restoring valid inputs must restore numeric durations. A finite inverted interval remains a separate Check windows case with a clamped zero duration.
 - Cross-midnight intervals such as 23:00–01:00 are inverted in this same-day model and produce Check windows; they are not interpreted as tomorrow's end.
-- The existing browser fixture verifies the initial 30 minutes, changes the second start to 19:00 and verifies 0 minutes. The other boundary examples above are useful manual verification scenarios rather than claims of broader automated browser coverage.
+- The browser fixture retains the initial 30-minute and second-start-at-19:00 zero-minute checks. It also verifies duration rows, clears and restores each of the four time inputs independently, checks both rows unavailable together, verifies a touching boundary and a finite inverted interval, and restores the initial 30-minute result. Other examples above remain useful additional manual review scenarios.
 - Never submit a live meeting, attendance record or real calendar availability; this interface is a fictional local exercise.
 
 ## Open and integrate the example
