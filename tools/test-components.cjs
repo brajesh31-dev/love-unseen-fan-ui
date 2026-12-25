@@ -59,10 +59,101 @@ const tests=[
 {name:"library-shelf",run:async(page,downloadFile)=>{await page.locator('#genre').selectOption('Art');assert.equal(await page.locator('#books .card').count(),2);await page.getByRole('button',{name:'Mark read Blue Night'}).click();await page.locator('#unread').check();assert.equal(await page.locator('#books .card').count(),1);}},
 {name:"notebook-layout",run:async(page,downloadFile)=>{await page.locator('#width').fill('60');await page.locator('#spacing').fill('20');assert.equal(await page.locator('#summary').textContent(),'60% · 2.0 LINE');assert.equal(await page.locator('#page').evaluate(x=>x.style.width),'60%');}},
 {name:"embossed-card",run:async(page,downloadFile)=>{await page.getByRole('button',{name:'Cell 1 blank'}).press('Enter');assert.equal(await page.locator('#summary').textContent(),'1 STAMPS');await page.locator('#undo').click();assert.equal(await page.locator('#summary').textContent(),'0 STAMPS');}},
-{name:"envelope-fold",run:async(page,downloadFile)=>{await page.locator('#height').fill('80');await page.locator('#width').fill('200');assert.equal(await page.locator('#summary').textContent(),'200 × 100 · FLAP 80');}},
-{name:"ribbon-palette",run:async(page,downloadFile)=>{await page.locator('#add').click();await page.locator('#ribbon').selectOption('Sky');await page.locator('#add').click();await page.getByRole('button',{name:'Move up 2'}).click();assert.match(await page.locator('#ribbons .row').first().textContent(),/Sky/);await page.locator('#undo').click();assert.match(await page.locator('#ribbons .row').first().textContent(),/Rose/);}},
-{name:"sky-tile-mosaic",run:async(page,downloadFile)=>{await page.getByRole('button',{name:'Tile 1 empty'}).click();await page.locator('#shade').selectOption('Rose');await page.getByRole('button',{name:'Tile 2 empty'}).click();assert.match(await page.locator('#summary').textContent(),/Indigo: 1.*Rose: 1/);await page.locator('#clear').click();assert.match(await page.locator('#summary').textContent(),/Indigo: 0.*Rose: 0/);}},
-{name:"border-proof",run:async(page,downloadFile)=>{await page.locator('#width').fill('8');await page.locator('#style').selectOption('double');assert.equal(await page.locator('#summary').textContent(),'8 PX · DOUBLE');assert.equal(await page.locator('#proof').evaluate(x=>x.style.borderStyle),'double');}},
-{name:"picnic-checklist",run:async(page,downloadFile)=>{await page.getByRole('checkbox',{name:'Tea cups'}).check();assert.equal(await page.locator('#summary').textContent(),'1/3 READY');await page.locator('#add').click();assert.equal(await page.locator('#summary').textContent(),'1/4 READY');await page.locator('#reset').click();assert.equal(await page.locator('#summary').textContent(),'0/4 READY');}}
+{name:"envelope-fold",run:async(page,downloadFile)=>{await page.locator('#height').fill('80');await page.locator('#width').fill('200');assert.equal(await page.locator('#summary').textContent(),'200 × 100 · FLAP 80');
+  const paper=page.locator('#paper');
+  for(const [w,h,x] of [[200,80,30],[100,20,80],[220,90,20],[180,60,40]]) {
+    await page.locator('#width').fill(String(w));
+    await page.locator('#height').fill(String(h));
+    assert.equal(await paper.locator('*').count(),2);
+    assert.equal(await paper.locator('rect').getAttribute('x'),String(x));
+    assert.equal(await paper.locator('rect').getAttribute('width'),String(w));
+    assert.equal(await paper.locator('rect').getAttribute('height'),'100');
+    assert.equal(await paper.locator('path').getAttribute('d'),'M'+x+' 65 L130 '+(65+h)+' L'+(x+w)+' 65 Z');
+    assert.equal(await page.locator('#summary').textContent(),w+' × 100 · FLAP '+h);
+  }
+}},
+{name:"ribbon-palette",run:async(page,downloadFile)=>{await page.locator('#add').click();await page.locator('#ribbon').selectOption('Sky');await page.locator('#add').click();await page.getByRole('button',{name:'Move up 2'}).click();assert.match(await page.locator('#ribbons .row').first().textContent(),/Sky/);await page.locator('#undo').click();assert.match(await page.locator('#ribbons .row').first().textContent(),/Rose/);
+  const rows=page.locator('#ribbons .row');
+  const names=()=>rows.locator('.swatch').allTextContents();
+  assert.deepEqual(await names(),['Rose','Sky']);
+  assert.equal(await rows.first().getByRole('button').isDisabled(),true);
+  await page.locator('#ribbon').selectOption('Rose');
+  await page.locator('#add').click();
+  await page.getByRole('button',{name:'Move up 3'}).click();
+  assert.deepEqual(await names(),['Rose','Rose','Sky']);
+  await page.getByRole('button',{name:'Move up 2'}).click();
+  assert.deepEqual(await names(),['Rose','Rose','Sky']);
+  for(const expected of [['Rose','Rose','Sky'],['Rose','Sky','Rose'],['Rose','Sky'],['Rose'],[]]) {
+    await page.locator('#undo').click();
+    assert.deepEqual(await names(),expected);
+    assert.equal(await page.locator('#summary').textContent(),expected.length+' RIBBONS');
+  }
+  assert.equal(await page.locator('#undo').isDisabled(),true);
+  assert.equal(await page.locator('#ribbon').inputValue(),'Rose');
+}},
+{name:"sky-tile-mosaic",run:async(page,downloadFile)=>{await page.getByRole('button',{name:'Tile 1 empty'}).click();await page.locator('#shade').selectOption('Rose');await page.getByRole('button',{name:'Tile 2 empty'}).click();assert.match(await page.locator('#summary').textContent(),/Indigo: 1.*Rose: 1/);await page.locator('#clear').click();assert.match(await page.locator('#summary').textContent(),/Indigo: 0.*Rose: 0/);
+  const tiles=page.locator('#mosaic button');
+  assert.equal(await tiles.count(),12);
+  assert.equal(await page.locator('#shade').inputValue(),'Rose');
+  await page.getByRole('button',{name:'Tile 1 empty'}).press('Enter');
+  assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Tile 1 Rose');
+  await page.locator('#shade').selectOption('Pearl');
+  await page.getByRole('button',{name:'Tile 1 Rose'}).press('Space');
+  assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Tile 1 Pearl');
+  assert.equal(await page.locator('#summary').textContent(),'Indigo: 0 / Rose: 0 / Pearl: 1');
+  await page.getByRole('button',{name:'Tile 1 Pearl'}).press('Enter');
+  assert.equal(await page.locator('#summary').textContent(),'Indigo: 0 / Rose: 0 / Pearl: 1');
+  for(let i=1;i<12;i++) await tiles.nth(i).click();
+  assert.equal(await page.locator('#summary').textContent(),'Indigo: 0 / Rose: 0 / Pearl: 12');
+  await page.locator('#shade').selectOption('Indigo');
+  await tiles.first().click();
+  assert.equal(await page.locator('#summary').textContent(),'Indigo: 1 / Rose: 0 / Pearl: 11');
+  await page.locator('#clear').click();
+  assert.equal(await tiles.count(),12);
+  assert.equal(await page.locator('#shade').inputValue(),'Indigo');
+  assert.equal(await page.locator('#summary').textContent(),'Indigo: 0 / Rose: 0 / Pearl: 0');
+}},
+{name:"border-proof",run:async(page,downloadFile)=>{await page.locator('#width').fill('8');await page.locator('#style').selectOption('double');assert.equal(await page.locator('#summary').textContent(),'8 PX · DOUBLE');assert.equal(await page.locator('#proof').evaluate(x=>x.style.borderStyle),'double');
+  const proof=page.locator('#proof');
+  await page.locator('#color').fill('#465d93');
+  assert.equal(await page.locator('#summary').textContent(),'8 PX · DOUBLE');
+  assert.equal(await proof.evaluate(x=>getComputedStyle(x).borderTopColor),'rgb(70, 93, 147)');
+  for(const [w,s,c,rgb] of [[1,'dashed','#465d93','rgb(70, 93, 147)'],[12,'solid','#000000','rgb(0, 0, 0)']]) {
+    await page.locator('#width').fill(String(w));
+    await page.locator('#style').selectOption(s);
+    await page.locator('#color').fill(c);
+    assert.equal(await page.locator('#summary').textContent(),w+' PX · '+s.toUpperCase());
+    assert.deepEqual(await proof.evaluate(x=>[x.style.borderTopWidth,x.style.borderTopStyle,getComputedStyle(x).borderTopColor]),[w+'px',s,rgb]);
+  }
+}},
+{name:"picnic-checklist",run:async(page,downloadFile)=>{await page.getByRole('checkbox',{name:'Tea cups'}).check();assert.equal(await page.locator('#summary').textContent(),'1/3 READY');await page.locator('#add').click();assert.equal(await page.locator('#summary').textContent(),'1/4 READY');await page.locator('#reset').click();assert.equal(await page.locator('#summary').textContent(),'0/4 READY');
+  const labels=page.locator('#items label');
+  const meter=page.locator('#progress');
+  const counts=()=>meter.evaluate(x=>[Number(x.getAttribute('value')),Number(x.getAttribute('max'))]);
+  assert.equal(await labels.count(),4);
+  assert.deepEqual(await counts(),[0,4]);
+  await page.locator('#item').fill('   ');
+  await page.locator('#add').click();
+  assert.equal(await labels.count(),4);
+  await page.getByRole('checkbox',{name:'Tea cups'}).check();
+  await page.locator('#item').fill('  Postcards  ');
+  await page.locator('#add').click();
+  assert.equal(await labels.count(),5);
+  assert.equal(await page.locator('#item').inputValue(),'  Postcards  ');
+  assert.equal(await page.getByRole('checkbox',{name:'Postcards',exact:true}).count(),2);
+  await page.getByRole('checkbox',{name:'Postcards',exact:true}).last().check();
+  assert.equal(await page.getByRole('checkbox',{name:'Postcards',exact:true}).first().isChecked(),false);
+  assert.deepEqual(await counts(),[2,5]);
+  await page.locator('#item').fill('<paper>');
+  await page.locator('#add').click();
+  assert.equal(await labels.last().locator('span').textContent(),'<paper>');
+  assert.equal(await labels.last().locator('span *').count(),0);
+  assert.deepEqual(await counts(),[2,6]);
+  await page.locator('#reset').click();
+  assert.equal(await labels.count(),6);
+  assert.equal(await page.locator('#summary').textContent(),'0/6 READY');
+  assert.deepEqual(await counts(),[0,6]);
+  assert.equal(await page.locator('#items input:checked').count(),0);
+}}
 ];
 (async()=>{const browser=await chromium.launch({headless:true});let failures=[];try{for(const {name,run} of tests){if(process.env.TEST_ONLY&&!process.env.TEST_ONLY.split(',').includes(name))continue;for(const width of [930,390,320]){let page;try{page=await browser.newPage({viewport:{width,height:900},reducedMotion:width===320?'reduce':'no-preference',acceptDownloads:true});const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(pathToFileURL(path.resolve(__dirname,'../'+name+'/index.html')).href);assert.equal(await page.locator('img').evaluate(async i=>{await i.decode();return i.naturalWidth>0}),true);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'horizontal overflow at '+width);const downloadFile=async(button,filename)=>{const [dl]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:button}).click()]);assert.equal(dl.suggestedFilename(),filename);return fs.readFile(await dl.path(),'utf8')};await run(page,downloadFile);assert.deepEqual(errors,[]);await page.screenshot({path:'/tmp/loveunseen-'+name+'-'+width+'.png',fullPage:true});console.log(name,'PASS',width)}catch(e){console.error(name,width,e);failures.push(name+' '+width)}finally{await page?.close()}}}}finally{await browser.close()}if(failures.length){console.error('FAILED:',failures.join(', '));process.exitCode=1}else console.log('Every requested component passed.');})().catch(e=>{console.error(e);process.exitCode=1});
