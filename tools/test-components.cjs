@@ -2,7 +2,46 @@ const assert=require('node:assert/strict'),path=require('node:path'),fs=require(
 const tests=[
 {name:"memory-constellation",run:async(page,downloadFile)=>{await page.getByRole('button',{name:'Star • Kakeru'}).press('Enter');assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('aria-label')),'Star • Kakeru');await page.locator('#save').click();await page.getByRole('button',{name:'Crescent • Koharu'}).click();await page.locator('#date').fill('2026-07-01');await page.locator('#save').click();assert.match(await page.locator('#timeline .memory').first().textContent(),/2026-07-01/);await page.locator('#filter').selectOption('Star');assert.equal(await page.locator('#summary').textContent(),'1 SHOWN · 2 PINNED');await page.locator('#undo').click();assert.equal(await page.locator('#summary').textContent(),'1 SHOWN · 1 PINNED');}},
 {name:"invitation-rsvp",run:async(page,downloadFile)=>{await page.locator('#save').click();assert.equal(await page.locator('#summary').textContent(),'1 ATTENDING');await page.locator('#reply').selectOption('No');await page.locator('#save').click();assert.equal(await page.locator('#summary').textContent(),'0 ATTENDING');}},
-{name:"meeting-slip",run:async(page,downloadFile)=>{assert.equal(await page.locator('#overlap').textContent(),'30 min overlap');await page.locator('#c').fill('19:00');assert.equal(await page.locator('#overlap').textContent(),'0 min overlap');}},
+{name:"meeting-slip",run:async(page,downloadFile)=>{
+  assert.equal(await page.locator('#overlap').textContent(),'30 min overlap');
+  await page.locator('#c').fill('19:00');
+  assert.equal(await page.locator('#overlap').textContent(),'0 min overlap');
+  const row = i => page.locator('#bars .paper').nth(i);
+  assert.equal(await row(0).textContent(),'Window 1 · 90 min');
+  assert.equal(await row(1).textContent(),'Window 2 · 0 min');
+  await page.locator('#c').fill('18:00');
+  for (const [selector, original, affected, other] of [
+    ['#a','17:00',0,'Window 2 · 60 min'],
+    ['#b','18:30',0,'Window 2 · 60 min'],
+    ['#c','18:00',1,'Window 1 · 90 min'],
+    ['#d','19:00',1,'Window 1 · 90 min']
+  ]) {
+    await page.locator(selector).fill('');
+    assert.equal(await page.locator('#overlap').textContent(),'Check windows');
+    assert.equal(await row(affected).textContent(),'Window '+(affected+1)+' · unavailable');
+    assert.equal(await row(1-affected).textContent(),other);
+    await page.locator(selector).fill(original);
+    assert.equal(await page.locator('#overlap').textContent(),'30 min overlap');
+    assert.equal(await row(0).textContent(),'Window 1 · 90 min');
+    assert.equal(await row(1).textContent(),'Window 2 · 60 min');
+  }
+  await page.locator('#a').fill('');
+  await page.locator('#d').fill('');
+  assert.equal(await page.locator('#overlap').textContent(),'Check windows');
+  assert.equal(await row(0).textContent(),'Window 1 · unavailable');
+  assert.equal(await row(1).textContent(),'Window 2 · unavailable');
+  await page.locator('#a').fill('17:00');
+  await page.locator('#d').fill('19:00');
+  await page.locator('#c').fill('18:30');
+  assert.equal(await page.locator('#overlap').textContent(),'0 min overlap');
+  assert.equal(await row(1).textContent(),'Window 2 · 30 min');
+  await page.locator('#a').fill('20:00');
+  assert.equal(await page.locator('#overlap').textContent(),'Check windows');
+  assert.equal(await row(0).textContent(),'Window 1 · 0 min');
+  await page.locator('#a').fill('17:00');
+  await page.locator('#c').fill('18:00');
+  assert.equal(await page.locator('#overlap').textContent(),'30 min overlap');
+}},
 {name:"conversation-deck",run:async(page,downloadFile)=>{await page.locator('#done').click();assert.equal(await page.locator('#summary').textContent(),'1/4 COMPLETE');await page.locator('#skip').click();assert.equal(await page.locator('#prompt').textContent(),'A favorite book?');}},
 {name:"postcard-composer",run:async(page,downloadFile)=>{await page.locator('#message').fill('Hello moon');assert.equal(await page.locator('#body').textContent(),'Hello moon');assert.equal(await page.locator('#summary').textContent(),'10 CHARS');await page.locator('#shade').selectOption('#f3dce7');assert.equal(await page.locator('#postcard').evaluate(x=>x.style.background),'rgb(243, 220, 231)');}},
 {name:"envelope-index",run:async(page,downloadFile)=>{await page.locator('#add').click();await page.locator('#folder').selectOption('Friends');await page.locator('#title').fill('Tea time');await page.locator('#add').click();await page.locator('#view').selectOption('Friends');assert.equal(await page.locator('#summary').textContent(),'1 SLIPS');await page.getByRole('button',{name:'Delete Tea time'}).click();assert.equal(await page.locator('#summary').textContent(),'0 SLIPS');}},
