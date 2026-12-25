@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /love-unseen-fan-ui/
+Sitemap: https://brajesh31-dev.github.io/love-unseen-fan-ui/sitemap.xml
