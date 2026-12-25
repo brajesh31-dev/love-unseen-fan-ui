@@ -12,25 +12,24 @@ const description = 'Explore 25 independent, unofficial twilight-journal UI cont
 const html = read('index.html');
 const head = html.match(/<head>([^]*?)<\/head>/i)?.[1];
 assert.ok(head, 'homepage must have a head');
-const expected = [
-  [/<title>[^<]*<\/title>/gi, '<title>' + title + '</title>'],
-  [/<meta name="description" content="[^"]*">/gi, '<meta name="description" content="' + description + '">'],
-  [/<link rel="canonical" href="[^"]*">/gi, '<link rel="canonical" href="' + base + '">'],
-  [/<meta property="og:type" content="[^"]*">/gi, '<meta property="og:type" content="website">'],
-  [/<meta property="og:title" content="[^"]*">/gi, '<meta property="og:title" content="' + title + '">'],
-  [/<meta property="og:description" content="[^"]*">/gi, '<meta property="og:description" content="' + description + '">'],
-  [/<meta property="og:url" content="[^"]*">/gi, '<meta property="og:url" content="' + base + '">'],
-  [/<meta name="twitter:card" content="[^"]*">/gi, '<meta name="twitter:card" content="summary">'],
-  [/<meta name="twitter:title" content="[^"]*">/gi, '<meta name="twitter:title" content="' + title + '">'],
-  [/<meta name="twitter:description" content="[^"]*">/gi, '<meta name="twitter:description" content="' + description + '">']
-];
-for (const [pattern, value] of expected) assert.deepEqual(head.match(pattern), [value], 'exact single homepage field: ' + value);
+// Keep patterns separate from literal expected values; URLs are never regular expressions.
+const requireField = (pattern, value) => assert.deepEqual(head.match(pattern), [value], 'exact single homepage field: ' + value);
+requireField(/<title>[^<]*<\/title>/gi, '<title>' + title + '</title>');
+requireField(/<meta name="description" content="[^"]*">/gi, '<meta name="description" content="' + description + '">');
+requireField(/<link rel="canonical" href="[^"]*">/gi, '<link rel="canonical" href="' + base + '">');
+requireField(/<meta property="og:type" content="[^"]*">/gi, '<meta property="og:type" content="website">');
+requireField(/<meta property="og:title" content="[^"]*">/gi, '<meta property="og:title" content="' + title + '">');
+requireField(/<meta property="og:description" content="[^"]*">/gi, '<meta property="og:description" content="' + description + '">');
+requireField(/<meta property="og:url" content="[^"]*">/gi, '<meta property="og:url" content="' + base + '">');
+requireField(/<meta name="twitter:card" content="[^"]*">/gi, '<meta name="twitter:card" content="summary">');
+requireField(/<meta name="twitter:title" content="[^"]*">/gi, '<meta name="twitter:title" content="' + title + '">');
+requireField(/<meta name="twitter:description" content="[^"]*">/gi, '<meta name="twitter:description" content="' + description + '">');
 // Detect equivalent duplicates even if attribute order or quote style differs.
-const parseTags = (tag) => [...head.matchAll(new RegExp('<' + tag + '\\b[^>]*>', 'gi'))].map(match =>
+const parseTags = pattern => [...head.matchAll(pattern)].map(match =>
   Object.fromEntries([...match[0].matchAll(/([a-z][a-z0-9:_-]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>\x60]+))/gi)]
     .map(([, key, double, single, bare]) => [key.toLowerCase(), double ?? single ?? bare])));
-const metas = parseTags('meta');
-const links = parseTags('link');
+const metas = parseTags(/<meta\b[^>]*>/gi);
+const links = parseTags(/<link\b[^>]*>/gi);
 for (const key of ['description', 'og:type', 'og:title', 'og:description', 'og:url', 'twitter:card', 'twitter:title', 'twitter:description']) {
   assert.equal(metas.filter(m => (m.name || m.property || '').toLowerCase() === key).length, 1, 'duplicate or missing metadata: ' + key);
 }
