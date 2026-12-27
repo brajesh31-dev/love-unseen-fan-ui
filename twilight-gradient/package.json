@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-twilight-gradient",
   "version": "0.1.0",
+  "private": true,
   "description": "Mix paper-print gradient endpoint colors and angle; preview live and copy the CSS value as text.",
   "license": "MIT",
   "files": [
