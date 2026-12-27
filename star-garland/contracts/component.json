@@ -1,0 +1,64 @@
+{
+  "component": "star-garland",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-star-garland",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "pattern": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Star and moon",
+          "label": "Star and moon"
+        },
+        {
+          "value": "Star only",
+          "label": "Star only"
+        },
+        {
+          "value": "Moon and cloud",
+          "label": "Moon and cloud"
+        }
+      ]
+    },
+    "count": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "12",
+        "value": "6"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "garland": {
+      "tag": "div",
+      "attributes": {
+        "class": "garland"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "pattern": "input: choose toy symbol sequence",
+    "count": "input: choose length"
+  },
+  "runtime": "star-garland.js",
+  "illustration": "assets/star-garland.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
