@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "border-proof",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "border-proof.js",
+    "style": "border-proof.css",
+    "art": "assets/border-proof.webp",
+    "sha256": {
+      "index.html": "55b6ad0896ca6191821a40d4112063bc2ff6c186f3d6b4051e3539905e5be47d",
+      "border-proof.js": "e861e20e787ef6f003574608500c297855341fa1a2d1f38bc93450bd0177e73a",
+      "border-proof.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61",
+      "assets/border-proof.webp": "b6100e79fc2041ab4296f9e7db187cc839e1e316944adac28af6587b5ab6e648"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-border-proof",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#width",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "width",
+        "type": "range",
+        "min": "1",
+        "max": "12"
+      }
+    },
+    {
+      "selector": "#style",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "style"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "color",
+        "type": "color"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#proof",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "proof",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native width 1–12, style solid/dashed/double, color set CSS border shorthand on proof. Summary width/style uppercase, color not repeated. Decorative preview only, no printing/manufacturing."
+}
