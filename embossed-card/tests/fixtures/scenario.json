@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "embossed-card",
+  "scenario": "Sixteen decorative stamp cells. Every click snapshots current array and sets selected motif or clears for Erase; repeated same motif or clearing already empty still adds undo history. Undo restores previous snapshot; no exported stamp or credential.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STAMPS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Erase"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 Star"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STAMPS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
