@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-conversation-deck",
   "version": "0.1.0",
+  "private": true,
   "description": "Deal a gentle fictional conversation prompt, skip it or mark it complete; replay the deck.",
   "license": "MIT",
   "files": [
