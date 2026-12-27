@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "library-shelf",
+  "scenario": "Four fixed invented title/category pairs, read Set by index. Genre/unread filter combines and hides rows without clearing progress; summary count always all four. Mark read/unread toggles one. With unread-only enabled marking read hides that row. No actual books/loans or records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 READ"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Mark read Blue Night"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#genre",
+        "value": "Art"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#unread",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Mark read Sky Prints"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 READ"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
