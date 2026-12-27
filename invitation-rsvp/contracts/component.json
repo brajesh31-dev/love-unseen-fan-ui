@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "invitation-rsvp",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "invitation-rsvp.js",
+    "style": "invitation-rsvp.css",
+    "art": "assets/invitation-rsvp.webp",
+    "sha256": {
+      "index.html": "fa2b231548f6303f1e87b7a06653e5a9f8bab217945d778ee59b3e4c2a73ea69",
+      "invitation-rsvp.js": "a4e453771f344a29953f7b83d35e3a887063b292f55deda3ac6f62877b898b33",
+      "invitation-rsvp.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1",
+      "assets/invitation-rsvp.webp": "e464e0dd156d8af8d0dd7ab88ac177e788ee3ca6818e75ed325d0f3e9eec9097"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-invitation-rsvp",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#friend",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "friend"
+      }
+    },
+    {
+      "selector": "#reply",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "reply"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#list",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "list",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Generic runtime maps chosen fictional selector key to Yes/Maybe/No. Record overwrites existing reply, summary counts only Yes; Maybe/No still stored row. No delete, export, actual invitation or attendee contact. Fixed source HTML names excluded from strict candidate; do not enter real contacts."
+}
