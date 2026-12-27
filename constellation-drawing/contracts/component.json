@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "constellation-drawing",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "constellation-drawing.js",
+    "style": "constellation-drawing.css",
+    "art": "assets/constellation-drawing.webp",
+    "sha256": {
+      "index.html": "94ed7d60ae3e9fbce7aa54db00d41ef5af1e3fc4716163492f190f0bf12d24ba",
+      "constellation-drawing.js": "3b7d96713ee822b9b524dedd252a954fff56021d7d04ed12d9c920508e2d95fd",
+      "constellation-drawing.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61",
+      "assets/constellation-drawing.webp": "c3ce405dbb7eea2e0f742c58f267d980fa692715ca063eb0214fed8b5d6b293c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-constellation-drawing",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#stars",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stars",
+        "class": "actions"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sky",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "viewbox": "0 0 240 180",
+        "id": "sky",
+        "aria-label": "Decorative connected stars"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five fixed decorative points, each point button appends index to ordered history; duplicates allowed and count is number of clicks, not distinct points/edges. A polyline appears after at least two points. Undo pops last; Clear empties sequence. No astronomy, real navigation or chart export."
+}
