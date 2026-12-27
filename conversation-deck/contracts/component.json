@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "conversation-deck",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "conversation-deck.js",
+    "style": "conversation-deck.css",
+    "art": "assets/conversation-deck.webp",
+    "sha256": {
+      "index.html": "d1ec53a469d6577b45e99e953d6edbb60369e917c360f2df031fc14a799f8593",
+      "conversation-deck.js": "d1cb0fc34bfbd6d758b75832091052af23f655bd91ddc231e7adf5a9b70bc00a",
+      "conversation-deck.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61",
+      "assets/conversation-deck.webp": "796980665ed98d4f8221c5cee716d158466697a0f7d2f91258ab5f5d0a3a1076"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-conversation-deck",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#done",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "done"
+      }
+    },
+    {
+      "selector": "#skip",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "skip"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#prompt",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "prompt",
+        "class": "paper display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed benign sample prompt cards and current index. Complete adds current index to Set and advances wrapping; Next advances without marking. Re-completing same prompt does not increment count. Reset clears completion and returns first. No responses recorded, no conversation sent, no audio despite prompt text."
+}
