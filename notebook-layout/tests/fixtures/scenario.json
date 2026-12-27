@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "component": "notebook-layout",
+  "scenario": "Source-specific Notebook Layout native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "80% \u00b7 1.6 LINE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "60% \u00b7 1.6 LINE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spacing",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "60% \u00b7 2.0 LINE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100% \u00b7 2.0 LINE"
+        }
+      ]
+    }
+  ]
+}
