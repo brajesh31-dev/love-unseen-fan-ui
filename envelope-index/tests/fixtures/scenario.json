@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "envelope-index",
+  "scenario": "Add trims nonempty title, appends chosen folder record; duplicates allowed, fields retained. View filter hides nonmatching records; summary counts visible cards only. Delete splices actual array index captured by redraw, not filtered-list index. No real correspondence/storage or sending.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SLIPS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SLIPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#view",
+        "value": "Friends"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SLIPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#view",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SLIPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Delete Campus cafe"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SLIPS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
