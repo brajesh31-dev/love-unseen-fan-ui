@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "component": "twilight-gradient",
+  "scenario": "Source-specific Twilight Gradient native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#css",
+      "expected": "linear-gradient(90deg, #253453, #eab0c4)"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "180"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#css",
+          "expected": "linear-gradient(180deg, #253453, #eab0c4)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#css",
+          "expected": "linear-gradient(180deg, #ffffff, #eab0c4)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "360"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#css",
+          "expected": "linear-gradient(360deg, #ffffff, #eab0c4)"
+        }
+      ]
+    }
+  ]
+}
