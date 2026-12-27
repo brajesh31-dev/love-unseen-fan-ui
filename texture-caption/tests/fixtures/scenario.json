@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "component": "texture-caption",
+  "scenario": "Source-specific Texture Caption native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#texture",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#caption",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Ridges"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#texture",
+          "name": "data-motif",
+          "expected": "Ridges"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#texture",
+          "name": "aria-label",
+          "expected": "Ridges decorative motif"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#desc",
+        "value": "Paper surface."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "14 CHARACTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Ridges \u00b7 Paper surface."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "Waves"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Waves \u00b7 Paper surface."
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "14 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#desc",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARACTERS"
+        }
+      ]
+    }
+  ]
+}
