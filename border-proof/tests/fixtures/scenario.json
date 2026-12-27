@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "border-proof",
+  "scenario": "Native width 1–12, style solid/dashed/double, color set CSS border shorthand on proof. Summary width/style uppercase, color not repeated. Decorative preview only, no printing/manufacturing.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 PX · SOLID"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · SOLID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#style",
+        "value": "double"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · DOUBLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#color",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX · DOUBLE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
