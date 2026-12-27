@@ -1,0 +1,69 @@
+{
+  "component": "texture-caption",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-texture-caption",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "motif": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Dots",
+          "label": "Dots"
+        },
+        {
+          "value": "Ridges",
+          "label": "Ridges"
+        },
+        {
+          "value": "Waves",
+          "label": "Waves"
+        }
+      ]
+    },
+    "desc": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "100",
+        "value": "A soft pearl postcard"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "texture": {
+      "tag": "div",
+      "attributes": {
+        "class": "texture",
+        "role": "img"
+      }
+    },
+    "caption": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "motif": "input: change existing decorative option",
+    "desc": "input: caption and raw count"
+  },
+  "runtime": "texture-caption.js",
+  "illustration": "assets/texture-caption.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
