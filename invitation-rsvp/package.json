@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-invitation-rsvp",
   "version": "0.1.0",
+  "private": true,
   "description": "Record invited friends and their local fictional RSVP, with attendance count.",
   "license": "MIT",
   "files": [
