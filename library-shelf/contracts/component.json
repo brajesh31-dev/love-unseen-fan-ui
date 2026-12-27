@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "library-shelf",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "library-shelf.js",
+    "style": "library-shelf.css",
+    "art": "assets/library-shelf.webp",
+    "sha256": {
+      "index.html": "528943d3989b3d991db7718a9da5cfd7ab1c0c4a9c4334b55867b2203739742a",
+      "library-shelf.js": "ffde32c42a268319dd338585f247d132154894d8c92a204786869c1c32d7f113",
+      "library-shelf.css": "e60b35d9f1ba910dfaf434be378e1c007562702df19b45ba896f3df468f9b30a",
+      "assets/library-shelf.webp": "99f6992bf5a1c9121b85211519f49f8a1f04542a09587a550b6fbe6aae98362e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-library-shelf",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#genre",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "genre"
+      }
+    },
+    {
+      "selector": "#unread",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "unread",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#books",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "books",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#books",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "books",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed invented title/category pairs, read Set by index. Genre/unread filter combines and hides rows without clearing progress; summary count always all four. Mark read/unread toggles one. With unread-only enabled marking read hides that row. No actual books/loans or records."
+}
