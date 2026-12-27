@@ -1,0 +1,61 @@
+{
+  "component": "picnic-checklist",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-picnic-checklist",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "item": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "Postcards"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "items": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "progress": {
+      "tag": "progress",
+      "attributes": {
+        "max": "1",
+        "value": "0",
+        "class": "meter"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "item": "read trimmed fictional label on Add",
+    "add": "click: append unchecked item",
+    "reset": "click: uncheck all current items"
+  },
+  "runtime": "picnic-checklist.js",
+  "illustration": "assets/picnic-checklist.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
