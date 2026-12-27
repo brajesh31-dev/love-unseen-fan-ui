@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "component": "postcard-composer",
+  "scenario": "Source-specific Postcard Composer native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#body",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#recipient",
+        "value": "Paper friend"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#to",
+          "expected": "Paper friend"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": "Paper note."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Paper\nCard"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shade",
+        "value": "#f3dce7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#body",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
