@@ -1,0 +1,68 @@
+{
+  "component": "ribbon-palette",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-ribbon-palette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "ribbon": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Rose",
+          "label": "Rose"
+        },
+        {
+          "value": "Sky",
+          "label": "Sky"
+        },
+        {
+          "value": "Pearl",
+          "label": "Pearl"
+        },
+        {
+          "value": "Indigo",
+          "label": "Indigo"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ribbons": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "ribbon": "read selected color on Append",
+    "add": "click: append local label with history",
+    "undo": "click: previous array"
+  },
+  "runtime": "ribbon-palette.js",
+  "illustration": "assets/ribbon-palette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
