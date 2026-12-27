@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "component": "star-garland",
+  "scenario": "Source-specific Star Garland native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 MOTIFS"
+    },
+    {
+      "kind": "count",
+      "selector": "#garland span",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Moon and cloud"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#garland span:first-child",
+          "expected": "\u263e"
+        },
+        {
+          "kind": "text",
+          "selector": "#garland span:nth-child(2)",
+          "expected": "\u2601"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#garland span",
+          "expected": 7
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#pattern",
+        "value": "Star only"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#garland span:first-child",
+          "expected": "\u2605"
+        },
+        {
+          "kind": "text",
+          "selector": "#garland span:last-child",
+          "expected": "\u2605"
+        },
+        {
+          "kind": "count",
+          "selector": "#garland span",
+          "expected": 7
+        }
+      ]
+    }
+  ]
+}
