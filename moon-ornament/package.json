@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-moon-ornament",
   "version": "0.1.0",
+  "private": true,
   "description": "Change fictional paper moon phase and orientation in a decorative diagram; not astronomical predictions.",
   "license": "MIT",
   "files": [
