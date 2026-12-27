@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "component": "meeting-slip",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "meeting-slip.js",
+    "style": "meeting-slip.css",
+    "art": "assets/meeting-slip.webp",
+    "sha256": {
+      "index.html": "b9b0174dc77e7dd1f4e7df82339fbb1e91fc78f6c54497a59414eadcc6edd8da",
+      "meeting-slip.js": "87f7686cb34e1822c29516de7ccd68dffc4ff13971199d5811eaa240f055d58a",
+      "meeting-slip.css": "e60b35d9f1ba910dfaf434be378e1c007562702df19b45ba896f3df468f9b30a",
+      "assets/meeting-slip.webp": "88534da5b15a0e364a67dc25dbf11b763dba8a3f7a5ce07049c9959454fb0da2"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-meeting-slip",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "a",
+        "type": "time"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "b",
+        "type": "time"
+      }
+    },
+    {
+      "selector": "#c",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "c",
+        "type": "time"
+      }
+    },
+    {
+      "selector": "#d",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "d",
+        "type": "time"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#overlap",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "overlap",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#bars",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "bars"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four native times map to same-day mock minute windows; overlap max(0,min(end)-max(start)). Reversed or blank window yields Check windows; individual duration clamps reversed to zero or unavailable if missing. Equal endpoints valid zero, touching windows no overlap. No real scheduling, sending, calendar or notifications."
+}
