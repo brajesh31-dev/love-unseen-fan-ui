@@ -1,0 +1,82 @@
+{
+  "component": "postcard-composer",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-postcard-composer",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "recipient": {
+      "tag": "input",
+      "attributes": {
+        "value": "Dear friend",
+        "maxlength": "40"
+      }
+    },
+    "message": {
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "300"
+      }
+    },
+    "shade": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#fffaf6",
+          "label": "Pearl"
+        },
+        {
+          "value": "#f3dce7",
+          "label": "Rose"
+        },
+        {
+          "value": "#dce5f6",
+          "label": "Sky"
+        }
+      ]
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "postcard": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "to": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "body": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "recipient": "input: mirror neutral recipient",
+    "message": "input: mirror local message/count",
+    "shade": "input: choose paper color",
+    "export": "click: existing plaintext request only"
+  },
+  "runtime": "postcard-composer.js",
+  "illustration": "assets/postcard-composer.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
