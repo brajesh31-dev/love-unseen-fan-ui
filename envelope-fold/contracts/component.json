@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "envelope-fold",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "envelope-fold.js",
+    "style": "envelope-fold.css",
+    "art": "assets/envelope-fold.webp",
+    "sha256": {
+      "index.html": "1e2d64f002d09180f22c4408a68d9d7d304cd54f13e10e0ebcda4268e593cfcd",
+      "envelope-fold.js": "dba17441ad9d9c385d047645279d26584d8ad6851938e5bbec3ebffe820dced2",
+      "envelope-fold.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1",
+      "assets/envelope-fold.webp": "f8363e64f1c2e47e8e7a79d792a4ae6cecb11253642dee56d384029949325e3d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-envelope-fold",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#height",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "height",
+        "type": "range",
+        "min": "20",
+        "max": "90"
+      }
+    },
+    {
+      "selector": "#width",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "width",
+        "type": "range",
+        "min": "100",
+        "max": "220"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#paper",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "paper",
+        "viewbox": "0 0 260 200",
+        "aria-label": "Decorative folded paper preview"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native flap height and paper width rebuild rectangle/path; paper height fixed 100 SVG model units. Text reports width×100 and flap height. Pure decorative geometry, no physical folding instructions, mail or export."
+}
