@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "envelope-index",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "envelope-index.js",
+    "style": "envelope-index.css",
+    "art": "assets/envelope-index.webp",
+    "sha256": {
+      "index.html": "88f216a4615c2999960702e1a8a10397d18a04d962862e40aa6edc436b3fdf1d",
+      "envelope-index.js": "718dd47fa5ad9d3aecde8045f17d61a6476cdf8a97c61bf72b7e7aa6d52f2464",
+      "envelope-index.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1",
+      "assets/envelope-index.webp": "bb4cf723aa2f422641403ed787f66495878cb4a76485370db7dcba32beacdd42"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-envelope-index",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "title",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#folder",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "folder"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#view",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "view"
+      }
+    },
+    {
+      "selector": "#envelopes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "envelopes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#envelopes",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "envelopes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims nonempty title, appends chosen folder record; duplicates allowed, fields retained. View filter hides nonmatching records; summary counts visible cards only. Delete splices actual array index captured by redraw, not filtered-list index. No real correspondence/storage or sending."
+}
