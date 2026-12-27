@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-texture-caption",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange accessible text descriptions for a fictional textured scrapbook; choose a tactile motif and preview both text and pattern.",
   "license": "MIT",
   "files": [
