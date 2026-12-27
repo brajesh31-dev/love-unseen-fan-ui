@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "component": "sky-tile-mosaic",
+  "scenario": "Source-specific Sky Tile Mosaic native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Indigo: 0 / Rose: 0 / Pearl: 0"
+    },
+    {
+      "kind": "count",
+      "selector": "#mosaic button",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Indigo: 1 / Rose: 0 / Pearl: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shade",
+        "value": "Rose"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Indigo: 1 / Rose: 0 / Pearl: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Indigo: 1 / Rose: 1 / Pearl: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mosaic button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Indigo: 0 / Rose: 2 / Pearl: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Indigo: 0 / Rose: 0 / Pearl: 0"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#mosaic button:first-child",
+          "name": "aria-label",
+          "expected": "Tile 1 empty"
+        }
+      ]
+    }
+  ]
+}
