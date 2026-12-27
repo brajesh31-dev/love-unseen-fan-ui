@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "exhibit-layout",
+  "scenario": "Four mock slots start Empty; clicking places selected station, clears previous location of same nonempty station. Existing occupant in target overwritten, not moved elsewhere. Empty clears selected slot; no undo/reset action except reload or placing Empty. Music option is category only. No real event layout, booking or routing.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 STATIONS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "1 · Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "2 · Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#station",
+        "value": "Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "2 · Prints"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#station",
+        "value": "Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 STATIONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "2 · Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 STATIONS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
