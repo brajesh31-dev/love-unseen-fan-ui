@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "component": "moon-ornament",
+  "scenario": "Source-specific Moon Ornament native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "FULL \u00b7 0\u00b0"
+    },
+    {
+      "kind": "count",
+      "selector": "#moon g circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#phase",
+        "value": "Crescent"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CRESCENT \u00b7 0\u00b0"
+        },
+        {
+          "kind": "count",
+          "selector": "#moon g circle",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#angle",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CRESCENT \u00b7 90\u00b0"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#moon g",
+          "name": "transform",
+          "expected": "rotate(90 120 90)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#phase",
+        "value": "Half"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "HALF \u00b7 90\u00b0"
+        },
+        {
+          "kind": "count",
+          "selector": "#moon g path",
+          "expected": 1
+        },
+        {
+          "kind": "count",
+          "selector": "#moon g circle",
+          "expected": 1
+        }
+      ]
+    }
+  ]
+}
