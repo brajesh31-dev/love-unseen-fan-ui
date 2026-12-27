@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "club-badges",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "club-badges.js",
+    "style": "club-badges.css",
+    "art": "assets/club-badges.webp",
+    "sha256": {
+      "index.html": "047572810e402afb354c15a0a5340b685005488daa8557f9ec3bb9a2f8d710db",
+      "club-badges.js": "b1c48055d42efff4b77caf89f511ffccf8c20d5a6de3c18409c3c52712b85436",
+      "club-badges.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61",
+      "assets/club-badges.webp": "f0d59cf9264a243d74ae87f0f70d0e2a057cc36d9fe233cb60317cbd3aac66d5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-club-badges",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "name"
+      }
+    },
+    {
+      "selector": "#badge",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "badge"
+      }
+    },
+    {
+      "selector": "#assign",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "assign"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#badges",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "badges",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native selector values map a fictional person to one badge. Assign overwrites previous badge for same key; unchanged selection does not create duplicates. Summary counts keys by Art/Books/Music; Music is category label only, no audio. Existing source HTML names excluded from new strict package; no real students, awards or profile data."
+}
