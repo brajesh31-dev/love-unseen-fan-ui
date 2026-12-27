@@ -1,0 +1,68 @@
+{
+  "component": "study-blocks",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-study-blocks",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "120",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "120",
+        "step": "15",
+        "value": "30"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "120",
+        "step": "15",
+        "value": "30"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "blocks": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: fictional first category minutes",
+    "b": "input: fictional second category minutes",
+    "c": "input: fictional third category minutes"
+  },
+  "runtime": "study-blocks.js",
+  "illustration": "assets/study-blocks.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
