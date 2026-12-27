@@ -1,0 +1,8 @@
+
+# Original software and artwork boundary
+
+This independent Love Unseen fan-inspired twilight journal is unofficial, not endorsed by or affiliated with anime rights holders. Underlying names, character and series rights/trademarks remain with respective owners. Existing generated fan-inspired source illustrations are not official frames, logos or copied manga/dialogue. MIT applies to original software only, not original fan imagery or underlying anime IP.
+
+Retain all 26 original source WebP images, original gallery and local illustrated archive context. New proposed strict v0.1.0 archive contains 24 eligible generic original JS/CSS pairs and umbrella with approved code-focused documents/license/metadata. No HTML, all art including neutral replacements, source examples, named protected values beyond required package identity, media/audio, new source-side declarations or tooling. Memory Constellation held entirely due fixed CSS WebP atlas and named runtime. Generic Invitation RSVP and Club Badges read host values; original named HTML and source fixture data are source-only.
+
+No soundtrack, song, audio playback or protected music is part of new code. Music category is ordinary text. The controls demonstrate fictional stationery, campus and decorative design, not actual correspondence, personal records, booking, payment or external communication. Do not use examples for false invitations or identity. No real export action performed in documentation audit. Consumer supplies own authorized markup/presentation and synthetic values. No new publication/public npm staging asserted. See [Security](SECURITY.md), [Privacy](PRIVACY.md) and [Support](SUPPORT.md).
