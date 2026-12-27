@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "component": "ribbon-palette",
+  "scenario": "Source-specific Ribbon Palette native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 RIBBONS"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 RIBBONS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#ribbons .row:first-child button",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ribbon",
+        "value": "Sky"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 RIBBONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 RIBBONS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#ribbons .row:nth-child(2) button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ribbons .row:first-child .swatch",
+          "expected": "Sky"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ribbons .row:first-child .swatch",
+          "expected": "Rose"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 RIBBONS"
+        }
+      ]
+    }
+  ]
+}
