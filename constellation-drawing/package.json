@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-constellation-drawing",
   "version": "0.1.0",
+  "private": true,
   "description": "Connect paper star points into a decorative constellation drawing, with undo and clear.",
   "license": "MIT",
   "files": [
