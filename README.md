@@ -39,7 +39,7 @@ Love Unseen Fan UI is a static collection of browser-based interface studies, no
 | Browser verification | Chromium, 930, 390 and 320 px widths; reduced motion at 320 px |
 | Local package checks | 25 component archives plus one umbrella archive |
 | Source manifest version | 0.1.0 |
-| Distribution | Historical local illustrated source archives; proposed strict v0.1.0 24 eligible + umbrella, no new publication asserted |
+| Distribution | Historical local illustrated source archives; current GitHub verified strict v0.1.0 24 eligible + umbrella |
 
 The preserved predecessor verification revision is [source commit e17d006](https://github.com/brajesh31-dev/love-unseen-fan-ui/commit/e17d006294aabeda2acc732d0c3f9929efd3c70d). The existing [Pages run](https://github.com/brajesh31-dev/love-unseen-fan-ui/actions/runs/51382153197) succeeded for that commit. The [CodeQL Setup run](https://github.com/brajesh31-dev/love-unseen-fan-ui/actions/runs/51499981407) reports overall success, but its Analyze (javascript-typescript) job failed during Perform CodeQL Analysis; Analyze (actions) and Adjust Configuration succeeded. This is not a successful JavaScript/TypeScript security analysis or a current clean-security finding. Those are historical results, not a guarantee that later revisions pass until their own checks complete. This source audit uses baseline 1bc455e7509baf075df9ff353b51acbba36c6608. The earlier results remain historical evidence, not a new scan/deploy. This documentation does not add a chapter or publish registry archives.
 
@@ -178,7 +178,7 @@ flowchart TD
   D --> E["Local fictional data or derived geometry"]
   E --> F["Text, CSS and SVG state"]
   E --> G["Optional user-triggered local text file"]
-  H["Strict code-only candidate"] --> I["Actual installed JS and CSS"]
+  H["Verified strict code-only archive"] --> I["Actual installed JS and CSS"]
   I --> J["Separate compatible synthetic host document"]
   J --> K["Native state and response-byte verification"]
 ```
@@ -219,7 +219,7 @@ You can read a chapter's existing README and inspect the actual DOM and JavaScri
 
 ## Offline archive commands
 
-The commands below demonstrate local source archives. They do not install a published package by name, and they do not publish or grant rights to illustrations. The current manifests include illustrative assets; local archive tests intentionally verify those files. Separate proposed strict code-only v0.1.0 has a reviewed candidate boundary, not the illustrated source archive format; actual installed and registry verification remain separate.
+The commands below demonstrate local source archives. They do not install a published package by name, and they do not publish or grant rights to illustrations. The current manifests include illustrative assets; local archive tests intentionally verify those files. The verified GitHub strict code-only v0.1.0 has a separate reviewed boundary, not the illustrated source archive format. Installed browser and public GitHub version checks passed independently.
 
 Use a temporary directory for a test install, keeping local project files unmodified. From the repository root, choose the component folder explicitly:
 
@@ -270,7 +270,7 @@ To check the umbrella instead, use a fresh workspace and set `TARGET=.`; its loc
 | [Border Proof](border-proof/) | `@brajesh31-dev/loveunseen-border-proof` | `npm pack ./border-proof --offline --ignore-scripts` |
 | [Picnic Checklist](picnic-checklist/) | `@brajesh31-dev/loveunseen-picnic-checklist` | `npm pack ./picnic-checklist --offline --ignore-scripts` |
 
-These source names are local manifests; proposed strict candidate names below are not public availability or registry commands.
+Source manifest names are distinct from the 25 independently verified public GitHub package versions listed below.
 
 ## Verification
 
@@ -315,11 +315,11 @@ The repository's root license applies to original code only. Existing local pack
 
 ## Distribution status
 
-The reviewed predecessor sidebar reported no releases or packages and source manifest version 0.1.0 is not actual package availability. At the present source audit baseline 1bc455e7509baf075df9ff353b51acbba36c6608 no new release is asserted. Original source manifests retain identity/version and private guard against accidental publication. Their existing art-bearing local archive verification is separate from strict code-only archive scope.
+The reviewed predecessor sidebar reported no releases or packages and source manifest version 0.1.0 is not actual package availability. At the historical source audit baseline 1bc455e7509baf075df9ff353b51acbba36c6608 no release was observed. The independently verified new release records are below. Original source manifests retain identity/version and private guard against accidental publication. Their existing art-bearing local archive verification is separate from strict code-only archive scope.
 
-The proposed strict v0.1.0 archive includes 24 eligible original generic JS/CSS controls plus umbrella. Memory Constellation is held entirely source-only due to fixed CSS WebP portrait sprites and named character runtime. Invitation RSVP and Club Badges generic scripts read host-selected names and categories; named original HTML/fixtures stay source-only and new consumer fixtures use neutral synthetic inputs. Club Badges and Study Blocks have existing Music text categories only; no audio or music added. All 25 source pages and 26 illustrations remain intact.
+The verified strict GitHub v0.1.0 archive includes 24 eligible original generic JS/CSS controls plus umbrella. Memory Constellation is held entirely source-only due to fixed CSS WebP portrait sprites and named character runtime. Invitation RSVP and Club Badges generic scripts read host-selected names and categories; named original HTML/fixtures stay source-only and new consumer fixtures use neutral synthetic inputs. Club Badges and Study Blocks have existing Music text categories only; no audio or music added. All 25 source pages and 26 illustrations remain intact.
 
-Candidate identities follow @brajesh31-dev/loveunseen-<slug>@0.1.0 and umbrella @brajesh31-dev/love-unseen-fan-ui@0.1.0. 25 candidate identities per destination/scope form, across GitHub organization, personal npm and organization npm =>75 offline variants only when actually built and verified. Public npm staging deferred. See [Package inventory](docs/PACKAGES.md).
+Verified GitHub identities follow @brajesh31-dev/loveunseen-<slug>@0.1.0 and umbrella @brajesh31-dev/love-unseen-fan-ui@0.1.0. 25 verified archive identities per destination/scope form, across GitHub organization, personal npm and organization npm =>75 verified offline variants. Public npm staging deferred. See [Package inventory](docs/PACKAGES.md).
 
 Strict payload exact audited JS/CSS and approved code-focused documents/license/necessary metadata only. No HTML, source artwork, neutral replacement SVG, examples, named franchise data beyond required identity, media/audio, new source-side type declarations or tooling. Strict archive requires compatible isolated native host document and independently cleared presentation. Once a real verified archive exists, install actual tarball offline:
 
@@ -352,3 +352,13 @@ Original source HTML/art may be separate authorized local test fixture, never ar
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [DESIGN.md](DESIGN.md), [SECURITY.md](SECURITY.md) and [LICENSE](LICENSE). Contributions should solve a specific problem, preserve fictional/local-only examples, and include evidence of actual interaction behavior. Keep original source and illustrated asset rights distinct. The existing license explicitly excludes fan illustrations, franchise IP and trademark rights from the MIT grant. Use only original software and material for which the necessary rights exist.
 
 This independent fan project is neither affiliated with nor endorsed by the underlying anime rights holders. The source's original theme and artwork should not be confused with an official production or a license to redistribute illustrated material.
+
+## Verified release and archive inventory
+
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases (24 controls plus umbrella) with 75 matching release attachments. Fifty public npm scope-specific archive variants are prepared offline, not submitted. All 26 canonical Pages URLs, sitemap and robots.txt responded HTTP 200.
+
+    npm install @brajesh31-dev/love-unseen-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+## Download the verified code-only release without registry sign-in
+
+[Umbrella v0.1.0 exact release](https://github.com/brajesh31-dev/love-unseen-fan-ui/releases/tag/v0.1.0) · [Border Proof v0.1.0 exact release](https://github.com/brajesh31-dev/love-unseen-fan-ui/releases/tag/border-proof-v0.1.0). Both public archive downloads were freshly fetched without authentication, checksum verified and installed offline in isolated consumer directories. See [download and install commands](docs/INSTALLATION.md#download-a-verified-release-archive-without-registry-sign-in). GitHub Packages requires registry authentication; public npm remains deferred.
