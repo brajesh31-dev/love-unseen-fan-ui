@@ -1,0 +1,65 @@
+{
+  "component": "moon-ornament",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-moon-ornament",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "phase": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Full",
+          "label": "Full"
+        },
+        {
+          "value": "Crescent",
+          "label": "Crescent"
+        },
+        {
+          "value": "Half",
+          "label": "Half"
+        }
+      ]
+    },
+    "angle": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "360",
+        "value": "0"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "moon": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 180",
+        "aria-label": "Decorative moon ornament"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "phase": "input: decorative shape selector",
+    "angle": "input: toy rotation"
+  },
+  "runtime": "moon-ornament.js",
+  "illustration": "assets/moon-ornament.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
