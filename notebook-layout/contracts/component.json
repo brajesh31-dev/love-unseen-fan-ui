@@ -1,0 +1,55 @@
+{
+  "component": "notebook-layout",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-notebook-layout",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "40",
+        "max": "100",
+        "value": "80"
+      }
+    },
+    "spacing": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "12",
+        "max": "24",
+        "value": "16"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "page": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "width": "input: relative width percent",
+    "spacing": "input: unitless line-height times10"
+  },
+  "runtime": "notebook-layout.js",
+  "illustration": "assets/notebook-layout.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
