@@ -1,0 +1,28 @@
+
+name: Archive or installed runtime problem
+description: Report exact candidate scope or real installed runtime defect.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, name, version, source SHA and archive digest
+      description: Local archive or actual verified registry artifact, single or umbrella.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Actual installed paths and synthetic native reproduction
+      description: JS/CSS response paths and byte provenance; compatible host markup, no source fallback.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Boundaries
+      options:
+        - label: No private records, credentials, named source data, media or actual communication.
+          required: true
+        - label: Offline archive readiness distinguished from verified registry availability.
+          required: true
