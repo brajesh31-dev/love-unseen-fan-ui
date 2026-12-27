@@ -1,0 +1,59 @@
+{
+  "component": "sky-tile-mosaic",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-sky-tile-mosaic",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "shade": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Indigo",
+          "label": "Indigo"
+        },
+        {
+          "value": "Rose",
+          "label": "Rose"
+        },
+        {
+          "value": "Pearl",
+          "label": "Pearl"
+        }
+      ]
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "mosaic": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "shade": "read selected shade on tile click",
+    "clear": "click: empty all12 cells"
+  },
+  "runtime": "sky-tile-mosaic.js",
+  "illustration": "assets/sky-tile-mosaic.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
