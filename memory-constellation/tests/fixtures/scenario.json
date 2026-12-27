@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "component": "memory-constellation",
+  "scenario": "Source-specific Memory Constellation native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SHOWN \u00b7 0 PINNED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#portraits button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#note",
+        "value": "Paper card"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SHOWN \u00b7 0 PINNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHOWN \u00b7 1 PINNED"
+        },
+        {
+          "kind": "text",
+          "selector": "#timeline .memory p",
+          "expected": "Paper card"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "Star"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SHOWN \u00b7 1 PINNED"
+        },
+        {
+          "kind": "count",
+          "selector": "#timeline .memory",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#filter",
+        "value": "All motifs"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SHOWN \u00b7 1 PINNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SHOWN \u00b7 0 PINNED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
