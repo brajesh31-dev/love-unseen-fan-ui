@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "cafe-seating",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "cafe-seating.js",
+    "style": "cafe-seating.css",
+    "art": "assets/cafe-seating.webp",
+    "sha256": {
+      "index.html": "038d14f5590b170e6e93cb6d3ef1bedfbde9f5780e6768d1336054c21450eb0e",
+      "cafe-seating.js": "a0b8943eb72e33a4c96d8afc9cdd9864ecc748b2b2089c745d6c9abc0e6d275f",
+      "cafe-seating.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1",
+      "assets/cafe-seating.webp": "345aa33b5046d38989ae2a072e93bc7af09527d35299acbeaf8aea12b0817c3a"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-cafe-seating",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#table",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "table"
+      }
+    },
+    {
+      "selector": "#size",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "size",
+        "type": "number",
+        "min": "1",
+        "max": "4"
+      }
+    },
+    {
+      "selector": "#book",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "book"
+      }
+    },
+    {
+      "selector": "#tables",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tables",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tables",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tables",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three fixed fictional tables capacities 2/4/3. Reserve locally accepts integer 1 through selected capacity only when table empty; second hold rejected, not cumulative. Release zeroes selected table, even already empty. Summary held seats sum; status may remain stale after release. No actual cafe booking, payment or external communication."
+}
