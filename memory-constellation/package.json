@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-memory-constellation",
   "version": "0.1.0",
+  "private": true,
   "description": "Link illustrated memory cards to fictional dates and short personal notes; filter the constellation, reorder entries by date and undo changes.",
   "license": "MIT",
   "files": [
