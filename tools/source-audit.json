@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "repo": "brajesh31-dev/love-unseen-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "c2694b4be8a9f4210202cf478af17315c61426b0f5a988fbbb7601a2c098ac81",
+  "umbrellaBaseName": "love-unseen-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "memory-constellation",
+      "reasons": [
+        "CSS references excluded fan artwork assets/memory-constellation.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "memory-constellation/memory-constellation.js": "bd63431e024ef0d04758ce2103470b7218ae01501c8fddf0d62608ae40974276",
+        "memory-constellation/memory-constellation.css": "33a44157ef65c8b5ab34a640d02b7d682d5cac873098e480cbae77265d99f7fc"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "border-proof",
+      "baseName": "loveunseen-border-proof",
+      "description": "Preview decorative print borders with varying thickness, style and ink color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "style",
+          "element": "select",
+          "options": [
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            },
+            {
+              "value": "double"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#a44f76"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "border-proof/border-proof.js": "e861e20e787ef6f003574608500c297855341fa1a2d1f38bc93450bd0177e73a",
+        "border-proof/border-proof.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61"
+      }
+    },
+    {
+      "slug": "cafe-seating",
+      "baseName": "loveunseen-cafe-seating",
+      "description": "Allocate parties to sample cafe tables with seat capacity checks and release reservations.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tables",
+          "element": "div"
+        },
+        {
+          "id": "table",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "4"
+        },
+        {
+          "id": "book",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cafe-seating/cafe-seating.js": "a0b8943eb72e33a4c96d8afc9cdd9864ecc748b2b2089c745d6c9abc0e6d275f",
+        "cafe-seating/cafe-seating.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1"
+      }
+    },
+    {
+      "slug": "club-badges",
+      "baseName": "loveunseen-club-badges",
+      "description": "Assign a campus club badge to each fictional attendee and count badges by category.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "badges",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "select",
+          "options": [
+            {
+              "value": "Member A"
+            },
+            {
+              "value": "Member B"
+            },
+            {
+              "value": "Member C"
+            },
+            {
+              "value": "Member D"
+            }
+          ],
+          "optionDomainNote": "Consumer-authored distinct local fictional labels; choices above are neutral examples only."
+        },
+        {
+          "id": "badge",
+          "element": "select",
+          "options": [
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Books"
+            },
+            {
+              "value": "Music"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-badges/club-badges.js": "b1c48055d42efff4b77caf89f511ffccf8c20d5a6de3c18409c3c52712b85436",
+        "club-badges/club-badges.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61"
+      }
+    },
+    {
+      "slug": "constellation-drawing",
+      "baseName": "loveunseen-constellation-drawing",
+      "description": "Connect paper star points into a decorative constellation drawing, with undo and clear.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sky",
+          "element": "svg",
+          "viewbox": "0 0 240 180",
+          "aria-label": "Decorative connected stars"
+        },
+        {
+          "id": "stars",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "constellation-drawing/constellation-drawing.js": "3b7d96713ee822b9b524dedd252a954fff56021d7d04ed12d9c920508e2d95fd",
+        "constellation-drawing/constellation-drawing.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61"
+      }
+    },
+    {
+      "slug": "conversation-deck",
+      "baseName": "loveunseen-conversation-deck",
+      "description": "Deal a gentle fictional conversation prompt, skip it or mark it complete; replay the deck.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "prompt",
+          "element": "div"
+        },
+        {
+          "id": "done",
+          "element": "button"
+        },
+        {
+          "id": "skip",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "conversation-deck/conversation-deck.js": "d1cb0fc34bfbd6d758b75832091052af23f655bd91ddc231e7adf5a9b70bc00a",
+        "conversation-deck/conversation-deck.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61"
+      }
+    },
+    {
+      "slug": "embossed-card",
+      "baseName": "loveunseen-embossed-card",
+      "description": "Compose a decorative embossed-card pattern using keyboard-operable cells; undo each stamp.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stamp",
+          "element": "div"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Star"
+            },
+            {
+              "value": "Moon"
+            },
+            {
+              "value": "Dot"
+            },
+            {
+              "value": "Erase"
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "embossed-card/embossed-card.js": "4194d27403819e1d65222238044331316cfcd541dea8f50fe4ff57dbd0239e24",
+        "embossed-card/embossed-card.css": "500b8d782bb9cf67cf24dafd113873162bc741e9d670b76ddd56ab66f2467266"
+      }
+    },
+    {
+      "slug": "envelope-fold",
+      "baseName": "loveunseen-envelope-fold",
+      "description": "Preview a decorative folded-paper avatar, varying flap height and paper proportions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "paper",
+          "element": "svg",
+          "viewbox": "0 0 260 200",
+          "aria-label": "Decorative folded paper preview"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "180",
+          "min": "100",
+          "max": "220"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "envelope-fold/envelope-fold.js": "dba17441ad9d9c385d047645279d26584d8ad6851938e5bbec3ebffe820dced2",
+        "envelope-fold/envelope-fold.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1"
+      }
+    },
+    {
+      "slug": "envelope-index",
+      "baseName": "loveunseen-envelope-index",
+      "description": "File sample memories into envelope categories then filter or delete individual slips.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "envelopes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Campus cafe",
+          "maxlength": "40"
+        },
+        {
+          "id": "folder",
+          "element": "select",
+          "options": [
+            {
+              "value": "Campus"
+            },
+            {
+              "value": "Friends"
+            },
+            {
+              "value": "Night sky"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "view",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Campus"
+            },
+            {
+              "value": "Friends"
+            },
+            {
+              "value": "Night sky"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "envelope-index/envelope-index.js": "718dd47fa5ad9d3aecde8045f17d61a6476cdf8a97c61bf72b7e7aa6d52f2464",
+        "envelope-index/envelope-index.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1"
+      }
+    },
+    {
+      "slug": "exhibit-layout",
+      "baseName": "loveunseen-exhibit-layout",
+      "description": "Place fictional exhibit stations on a four-cell paper floor plan; move or remove them and prevent duplicate station placement.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "floor",
+          "element": "div"
+        },
+        {
+          "id": "station",
+          "element": "select",
+          "options": [
+            {
+              "value": "Prints"
+            },
+            {
+              "value": "Books"
+            },
+            {
+              "value": "Music"
+            },
+            {
+              "value": "Welcome"
+            },
+            {
+              "value": "Empty"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "exhibit-layout/exhibit-layout.js": "368f2a038478c5ebf83dfd42635c1b3c4c2ae11f459d34d14cacd0ebae6deb86",
+        "exhibit-layout/exhibit-layout.css": "4d2237ee30aa56e97731f2831ff89237f8398dbb88753e5d3f6284830e90bf89"
+      }
+    },
+    {
+      "slug": "invitation-rsvp",
+      "baseName": "loveunseen-invitation-rsvp",
+      "description": "Record invited friends and their local fictional RSVP, with attendance count.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "friend",
+          "element": "select",
+          "options": [
+            {
+              "value": "Friend A"
+            },
+            {
+              "value": "Friend B"
+            },
+            {
+              "value": "Friend C"
+            },
+            {
+              "value": "Friend D"
+            }
+          ],
+          "optionDomainNote": "Consumer-authored distinct local fictional labels; choices above are neutral examples only."
+        },
+        {
+          "id": "reply",
+          "element": "select",
+          "options": [
+            {
+              "value": "Yes"
+            },
+            {
+              "value": "Maybe"
+            },
+            {
+              "value": "No"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "invitation-rsvp/invitation-rsvp.js": "a4e453771f344a29953f7b83d35e3a887063b292f55deda3ac6f62877b898b33",
+        "invitation-rsvp/invitation-rsvp.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1"
+      }
+    },
+    {
+      "slug": "lamp-proof",
+      "baseName": "loveunseen-lamp-proof",
+      "description": "Adjust illustrated paper preview brightness and compare the resulting text contrast ratio.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sheet",
+          "element": "div"
+        },
+        {
+          "id": "ratio",
+          "element": "p"
+        },
+        {
+          "id": "light",
+          "element": "input",
+          "type": "range",
+          "value": "240",
+          "min": "0",
+          "max": "255"
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "80"
+            },
+            {
+              "value": "255"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lamp-proof/lamp-proof.js": "49328883ecf58a0c3a0b78adb3ad545462426b957c8c0d7fe68b439276d5285c",
+        "lamp-proof/lamp-proof.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1"
+      }
+    },
+    {
+      "slug": "library-shelf",
+      "baseName": "loveunseen-library-shelf",
+      "description": "Filter fictional campus library books by category and toggle their local reading status.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "genre",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Fiction"
+            },
+            {
+              "value": "Poetry"
+            }
+          ]
+        },
+        {
+          "id": "unread",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-shelf/library-shelf.js": "ffde32c42a268319dd338585f247d132154894d8c92a204786869c1c32d7f113",
+        "library-shelf/library-shelf.css": "e60b35d9f1ba910dfaf434be378e1c007562702df19b45ba896f3df468f9b30a"
+      }
+    },
+    {
+      "slug": "meeting-slip",
+      "baseName": "loveunseen-meeting-slip",
+      "description": "Compare two proposed fictional meeting windows and show exact overlap.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "overlap",
+          "element": "p"
+        },
+        {
+          "id": "bars",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "time",
+          "value": "17:00"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "time",
+          "value": "18:30"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "time",
+          "value": "18:00"
+        },
+        {
+          "id": "d",
+          "element": "input",
+          "type": "time",
+          "value": "19:00"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "meeting-slip/meeting-slip.js": "87f7686cb34e1822c29516de7ccd68dffc4ff13971199d5811eaa240f055d58a",
+        "meeting-slip/meeting-slip.css": "e60b35d9f1ba910dfaf434be378e1c007562702df19b45ba896f3df468f9b30a"
+      }
+    },
+    {
+      "slug": "moon-ornament",
+      "baseName": "loveunseen-moon-ornament",
+      "description": "Change fictional paper moon phase and orientation in a decorative diagram; not astronomical predictions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "moon",
+          "element": "svg",
+          "viewbox": "0 0 240 180",
+          "aria-label": "Decorative moon ornament"
+        },
+        {
+          "id": "phase",
+          "element": "select",
+          "options": [
+            {
+              "value": "Full"
+            },
+            {
+              "value": "Crescent"
+            },
+            {
+              "value": "Half"
+            }
+          ]
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-ornament/moon-ornament.js": "25235b772297906ba73a34204e5d62cb956c5c1cddfce5193838f5bbd1f72ec0",
+        "moon-ornament/moon-ornament.css": "e60b35d9f1ba910dfaf434be378e1c007562702df19b45ba896f3df468f9b30a"
+      }
+    },
+    {
+      "slug": "notebook-layout",
+      "baseName": "loveunseen-notebook-layout",
+      "description": "Adjust journal column width and sample type line spacing with live page preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "page",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "80",
+          "min": "40",
+          "max": "100"
+        },
+        {
+          "id": "spacing",
+          "element": "input",
+          "type": "range",
+          "value": "16",
+          "min": "12",
+          "max": "24"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "notebook-layout/notebook-layout.js": "57a7a3f92c34d37dcd2353b981b25ae0fa8fbd91bfd072c4cdcd9f623425d38c",
+        "notebook-layout/notebook-layout.css": "8d5e2fc1d0f11ef2d9d84d4922bdd05169a6e78cbf0b2036ee1037338878de61"
+      }
+    },
+    {
+      "slug": "picnic-checklist",
+      "baseName": "loveunseen-picnic-checklist",
+      "description": "Manage sample picnic stationery and hospitality items with editable checklist and progress.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "value": "0",
+          "max": "1"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Postcards",
+          "maxlength": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "picnic-checklist/picnic-checklist.js": "1c3e277bf7819cfbfeefcc4efb15f0786a9808624ce61c9ed3e4e63630a9283e",
+        "picnic-checklist/picnic-checklist.css": "8bdd664be9dab7bac631066a64a3b7251cab4f912ab0d8343569eff70d725535"
+      }
+    },
+    {
+      "slug": "postcard-composer",
+      "baseName": "loveunseen-postcard-composer",
+      "description": "Compose a fictional postcard with live text, formatting and local text export.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "postcard",
+          "element": "div"
+        },
+        {
+          "id": "to",
+          "element": "h2"
+        },
+        {
+          "id": "body",
+          "element": "p"
+        },
+        {
+          "id": "recipient",
+          "element": "input",
+          "value": "Dear friend",
+          "maxlength": "40"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "maxlength": "300",
+          "value": "Meet at the campus cafe."
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "#fffaf6"
+            },
+            {
+              "value": "#f3dce7"
+            },
+            {
+              "value": "#dce5f6"
+            }
+          ]
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "postcard-composer/postcard-composer.js": "e9c0495029a48b78f705a608a0a8429871cfefa8eaae8a64c08457621216a4da",
+        "postcard-composer/postcard-composer.css": "0cdfcfb3d952ae0e9af1422c1d6fbcc400104919bf3d1248dfc9146469d5d674"
+      }
+    },
+    {
+      "slug": "postcard-puzzle",
+      "baseName": "loveunseen-postcard-puzzle",
+      "description": "Solve a three-by-three sliding paper postcard motif puzzle; undo moves or reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "postcard-puzzle/postcard-puzzle.js": "79e89e487864502c5a8b1ec3ab3e0c608048af6992ecbc18ede860b437d602ab",
+        "postcard-puzzle/postcard-puzzle.css": "cd0ba28fb8d7e4ecb48d957061b8a0fa1835c5642613a4fa5fd45ec8a0c71ba5"
+      }
+    },
+    {
+      "slug": "ribbon-palette",
+      "baseName": "loveunseen-ribbon-palette",
+      "description": "Choose and reorder decorative ribbon swatches with an undoable list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ribbons",
+          "element": "div"
+        },
+        {
+          "id": "ribbon",
+          "element": "select",
+          "options": [
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Sky"
+            },
+            {
+              "value": "Pearl"
+            },
+            {
+              "value": "Indigo"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-palette/ribbon-palette.js": "2b0132f6c0e7b5db97a13014b7053567883a1daac049b36b444a1d5d77a536ee",
+        "ribbon-palette/ribbon-palette.css": "d3f8d92b7f5972c0d6450593ee4f28b5f408f915622c0dbc46b74ce41beb7e1a"
+      }
+    },
+    {
+      "slug": "sky-tile-mosaic",
+      "baseName": "loveunseen-sky-tile-mosaic",
+      "description": "Toggle decorative night-sky print tiles in a grid and count selected colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "mosaic",
+          "element": "div"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "Indigo"
+            },
+            {
+              "value": "Rose"
+            },
+            {
+              "value": "Pearl"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "sky-tile-mosaic/sky-tile-mosaic.js": "313f4da7ffe26d4983d8e80affec2afca80980abc9e6416a9fd1ef41b35a83a9",
+        "sky-tile-mosaic/sky-tile-mosaic.css": "753d8c99c694a295156e6073743db698577f725b495c65764ead2dd9c84d18d6"
+      }
+    },
+    {
+      "slug": "star-garland",
+      "baseName": "loveunseen-star-garland",
+      "description": "Arrange a repeating decorative paper garland with configurable motif count and repeat pattern.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "garland",
+          "element": "div"
+        },
+        {
+          "id": "pattern",
+          "element": "select",
+          "options": [
+            {
+              "value": "Star and moon"
+            },
+            {
+              "value": "Star only"
+            },
+            {
+              "value": "Moon and cloud"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "star-garland/star-garland.js": "78fa23ae96f5e57db396b8ba778c608b9b63dd416c98fae9773d2e778f652640",
+        "star-garland/star-garland.css": "c346cbd4d9709176fba2c4b12b66e73522525d666d3ee33e1c971858d87e8840"
+      }
+    },
+    {
+      "slug": "study-blocks",
+      "baseName": "loveunseen-study-blocks",
+      "description": "Allocate study blocks between three fictional subjects within a fixed time budget.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "blocks",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "120",
+          "step": "15"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "120",
+          "step": "15"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "120",
+          "step": "15"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-blocks/study-blocks.js": "0a970d94b6a160afc150c3910856d00efa66b891575ebb44403c9fd5b211ea0e",
+        "study-blocks/study-blocks.css": "8bdd664be9dab7bac631066a64a3b7251cab4f912ab0d8343569eff70d725535"
+      }
+    },
+    {
+      "slug": "texture-caption",
+      "baseName": "loveunseen-texture-caption",
+      "description": "Arrange accessible text descriptions for a fictional textured scrapbook; choose a tactile motif and preview both text and pattern.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "texture",
+          "element": "div",
+          "role": "img"
+        },
+        {
+          "id": "caption",
+          "element": "p"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Dots"
+            },
+            {
+              "value": "Ridges"
+            },
+            {
+              "value": "Waves"
+            }
+          ]
+        },
+        {
+          "id": "desc",
+          "element": "input",
+          "value": "A soft pearl postcard",
+          "maxlength": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "texture-caption/texture-caption.js": "74d5ba791bf03ed198d3737013970da5be419cbb65321ba3b52899ff9c43fbcb",
+        "texture-caption/texture-caption.css": "64e5964f1198b4d534af10c16bdc70b9fe56a11bc930d9465c02084d24910262"
+      }
+    },
+    {
+      "slug": "twilight-gradient",
+      "baseName": "loveunseen-twilight-gradient",
+      "description": "Mix paper-print gradient endpoint colors and angle; preview live and copy the CSS value as text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "gradient",
+          "element": "div"
+        },
+        {
+          "id": "css",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#253453"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#eab0c4"
+        },
+        {
+          "id": "angle",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "0",
+          "max": "360"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "twilight-gradient/twilight-gradient.js": "8fc71738423e49477d94ec225b34bf88a238b5d4c9944efac695a29f10b46ff1",
+        "twilight-gradient/twilight-gradient.css": "8bdd664be9dab7bac631066a64a3b7251cab4f912ab0d8343569eff70d725535"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Club Badges and Invitation RSVP use neutral fictional host-owned names in docs, retaining category/reply domains. All examples are local fictional campus/design/café state, not actual education records, reservations or messages; Music is a label only. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
