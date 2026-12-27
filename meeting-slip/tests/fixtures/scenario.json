@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "meeting-slip",
+  "scenario": "Four native times map to same-day mock minute windows; overlap max(0,min(end)-max(start)). Reversed or blank window yields Check windows; individual duration clamps reversed to zero or unavailable if missing. Equal endpoints valid zero, touching windows no overlap. No real scheduling, sending, calendar or notifications.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#overlap",
+      "expected": "30 min overlap"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "18:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "0 min overlap"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "18:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "Check windows"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "19:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#overlap",
+          "expected": "0 min overlap"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
