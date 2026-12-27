@@ -29,9 +29,9 @@ Open [index.html](index.html) or serve authorized source. Deferred [classic scri
 
 ## Distribution and rights
 
-Proposed strict v0.1.0 exact original JS/CSS plus metadata/software license only. No HTML, artwork, neutral substitutes, source-only types, examples, fixtures or media. Compatible authorized host markup required; actual publication pending, public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus metadata/software license only. No HTML, artwork, neutral substitutes, source-only types, examples, fixtures or media. Compatible authorized host markup required; GitHub package version and named release verified; public npm deferred.
 
-Only after verified actual publication, visibility and authentication:
+With appropriate GitHub Packages authentication, install the verified edition:
 
 ```sh
 npm install @brajesh31-dev/loveunseen-border-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
