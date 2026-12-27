@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-ribbon-palette",
   "version": "0.1.0",
+  "private": true,
   "description": "Choose and reorder decorative ribbon swatches with an undoable list.",
   "license": "MIT",
   "files": [
