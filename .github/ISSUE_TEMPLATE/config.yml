@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Security guidance
+    url: https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SECURITY.md
+    about: Follow private reporting for sensitive vulnerabilities.
+  - name: Support
+    url: https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SUPPORT.md
+    about: Reproduce actual source or strict installed behavior.
