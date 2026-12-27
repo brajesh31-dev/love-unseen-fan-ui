@@ -1,0 +1,68 @@
+{
+  "component": "twilight-gradient",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-twilight-gradient",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#253453"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#eab0c4"
+      }
+    },
+    "angle": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "360",
+        "value": "90"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "gradient": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper",
+        "style": "height:160px"
+      }
+    },
+    "css": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: first CSS color",
+    "b": "input: second CSS color",
+    "angle": "input: gradient CSS angle"
+  },
+  "runtime": "twilight-gradient.js",
+  "illustration": "assets/twilight-gradient.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
