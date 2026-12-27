@@ -50,3 +50,10 @@ Describe any observed failure, uncertainty, intentionally excluded case or missi
 - [ ] The contribution is ready for real maintainer review; no skipped approval or forced merge is requested.
 
 See the repository's [support guide](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/SUPPORT.md), [community code of conduct](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/CODE_OF_CONDUCT.md), and [contributing guide](https://github.com/brajesh31-dev/love-unseen-fan-ui/blob/main/CONTRIBUTING.md). Please keep the discussion constructive and focused on the source and observed behavior.
+
+## Strict candidate boundary (if relevant)
+
+- [ ] Preserve art/source/SEO and private source manifests; Memory Constellation source-only, no HTML/art/neutral replacements/examples/named source values/new declarations/media in strict archive.
+- [ ] Exact installed package digest, source byte comparison, exports and actual installed JS/CSS response paths verified.
+- [ ] Source vs archive vs installed browser vs Pages/security vs actual registry/release evidence distinct; public npm staging deferred.
+- [ ] Synthetic values only, no real invitations/records/bookings/exports or music/audio.
