@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "club-badges",
+  "scenario": "Native selector values map a fictional person to one badge. Assign overwrites previous badge for same key; unchanged selection does not create duplicates. Summary counts keys by Art/Books/Music; Music is category label only, no audio. Existing source HTML names excluded from new strict package; no real students, awards or profile data.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Art: 0 / Books: 0 / Music: 0"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art: 1 / Books: 0 / Music: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art: 1 / Books: 0 / Music: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#badge",
+        "value": "Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art: 1 / Books: 0 / Music: 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art: 0 / Books: 1 / Music: 0"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
