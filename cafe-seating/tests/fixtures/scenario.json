@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "cafe-seating",
+  "scenario": "Three fixed fictional tables capacities 2/4/3. Reserve locally accepts integer 1 through selected capacity only when table empty; second hold rejected, not cumulative. Release zeroes selected table, even already empty. Summary held seats sum; status may remain stale after release. No actual cafe booking, payment or external communication.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SEATS HELD"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#book"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SEATS HELD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#book"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Table cannot fit reservation"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Release 0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SEATS HELD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#table",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SEATS HELD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SEATS HELD"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#book"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 SEATS HELD"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
