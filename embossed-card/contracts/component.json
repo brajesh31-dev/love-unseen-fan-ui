@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "embossed-card",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "embossed-card.js",
+    "style": "embossed-card.css",
+    "art": "assets/embossed-card.webp",
+    "sha256": {
+      "index.html": "2592769d4767a750cca43fdaac1a904f27ea3844b35eeeca7294b351b7de537a",
+      "embossed-card.js": "4194d27403819e1d65222238044331316cfcd541dea8f50fe4ff57dbd0239e24",
+      "embossed-card.css": "500b8d782bb9cf67cf24dafd113873162bc741e9d670b76ddd56ab66f2467266",
+      "assets/embossed-card.webp": "3b4b555bafa08095bd15ce86024d488a032fbd0032f747492392251f002b55d2"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-embossed-card",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    },
+    {
+      "selector": "#stamp",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stamp",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#stamp",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "stamp",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Sixteen decorative stamp cells. Every click snapshots current array and sets selected motif or clears for Erase; repeated same motif or clearing already empty still adds undo history. Undo restores previous snapshot; no exported stamp or credential."
+}
