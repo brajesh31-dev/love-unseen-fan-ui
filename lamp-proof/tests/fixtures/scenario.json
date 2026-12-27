@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "lamp-proof",
+  "scenario": "Paper model grayscale and ink shade compute sRGB relative luminance ratio with two-decimal display and raw ratio threshold 4.5. Equal colors 1:1. This visual comparison is not a real light meter, lamp hardware, comprehensive accessibility certificate or physical measurement.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4.5:1 OR ABOVE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#light",
+        "value": "255"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ink",
+        "value": "255"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "1.00:1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ink",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
