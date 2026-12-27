@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "component": "exhibit-layout",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "exhibit-layout.js",
+    "style": "exhibit-layout.css",
+    "art": "assets/exhibit-layout.webp",
+    "sha256": {
+      "index.html": "ebf5be0cda3d61be9f50cf560a4d3c5fb3f4b3d6e61e6e81f5e660089c49d7e2",
+      "exhibit-layout.js": "368f2a038478c5ebf83dfd42635c1b3c4c2ae11f459d34d14cacd0ebae6deb86",
+      "exhibit-layout.css": "4d2237ee30aa56e97731f2831ff89237f8398dbb88753e5d3f6284830e90bf89",
+      "assets/exhibit-layout.webp": "d7ba8d665e2d544f33a8316b2ab56ef738b5ceb1db50301b853b29a401aeeeef"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-exhibit-layout",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#station",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "station"
+      }
+    },
+    {
+      "selector": "#floor",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "floor",
+        "class": "grid"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#floor",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "floor",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four mock slots start Empty; clicking places selected station, clears previous location of same nonempty station. Existing occupant in target overwritten, not moved elsewhere. Empty clears selected slot; no undo/reset action except reload or placing Empty. Music option is category only. No real event layout, booking or routing."
+}
