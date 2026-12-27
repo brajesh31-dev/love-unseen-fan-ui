@@ -1,0 +1,94 @@
+{
+  "component": "memory-constellation",
+  "baseline": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "package": "@brajesh31-dev/loveunseen-memory-constellation",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "date": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-07-10"
+      }
+    },
+    "note": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "60",
+        "value": "Sky postcards"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "filter": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All motifs",
+          "label": "All motifs"
+        },
+        {
+          "value": "Crescent",
+          "label": "Crescent"
+        },
+        {
+          "value": "Star",
+          "label": "Star"
+        },
+        {
+          "value": "Rose sky",
+          "label": "Rose sky"
+        },
+        {
+          "value": "Cloud",
+          "label": "Cloud"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "portraits": {
+      "tag": "div",
+      "attributes": {
+        "class": "portraits"
+      }
+    },
+    "timeline": {
+      "tag": "div",
+      "attributes": {
+        "class": "timeline"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "date": "read fictional date on Pin",
+    "note": "read trimmed toy note",
+    "save": "click: append local entry",
+    "undo": "click: remove latest inserted pin",
+    "filter": "change: visible motif subset"
+  },
+  "runtime": "memory-constellation.js",
+  "illustration": "assets/memory-constellation.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
