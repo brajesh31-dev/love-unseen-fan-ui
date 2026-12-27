@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "component": "lamp-proof",
+  "baselineCommit": "1bc455e7509baf075df9ff353b51acbba36c6608",
+  "source": {
+    "entry": "index.html",
+    "script": "lamp-proof.js",
+    "style": "lamp-proof.css",
+    "art": "assets/lamp-proof.webp",
+    "sha256": {
+      "index.html": "980dd39aeedfae81e9abc3ca0ac1babd9fdaa60ec682b197bb6a95b117e9349b",
+      "lamp-proof.js": "49328883ecf58a0c3a0b78adb3ad545462426b957c8c0d7fe68b439276d5285c",
+      "lamp-proof.css": "049a679bf878b1645df00514120985b69d97a4fba05e59ae7ab869649cb772c1",
+      "assets/lamp-proof.webp": "26d2e513028ef7f9eb5766995b96e557e68a9ace7c99090264f0b777eed248f3"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/loveunseen-lamp-proof",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#light",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "light",
+        "type": "range",
+        "min": "0",
+        "max": "255"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "ink"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sheet",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "sheet",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#ratio",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "ratio",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Paper model grayscale and ink shade compute sRGB relative luminance ratio with two-decimal display and raw ratio threshold 4.5. Equal colors 1:1. This visual comparison is not a real light meter, lamp hardware, comprehensive accessibility certificate or physical measurement."
+}
