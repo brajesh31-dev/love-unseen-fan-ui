@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/loveunseen-envelope-index",
   "version": "0.1.0",
+  "private": true,
   "description": "File sample memories into envelope categories then filter or delete individual slips.",
   "license": "MIT",
   "files": [
